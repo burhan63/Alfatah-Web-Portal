@@ -1,0 +1,143 @@
+﻿@model Alfatah_Mart_Portal.Models.mdlOrders
+@{
+    ViewBag.Title = "Orders";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Orders</h2>
+
+<div class="right_col" role="main" style="height: 0px !important;">
+    <div class="x_content">
+        <div class="tab-content" id="myTabContent">
+            <div class="col-md-12 col-sm-12  ">
+                <div class="x_panel">
+                    <div class="x_title" style=" padding: 5px !important; ">
+                        <h2>Orders<small></small></h2>
+                        <div class="clearfix"></div>
+                    </div>
+
+                    <div class="x_content">
+                        <div class="col-sm-3 col-lg-3 col-md-3">
+                            <div class="form-group ">
+                                <label>From Date</label>
+                                <input type="text" class="form-control" id="txtFromDate" />
+                            </div>
+                        </div>
+                        <div class="col-sm-3 col-lg-3 col-md-3">
+                            <div class="form-group ">
+                                <label>To Date</label>
+                                <input type="text" class="form-control" id="txtToDate" />
+                            </div>
+                        </div>
+                        <div class="col-sm-2 col-lg-2 col-md-2">
+                            <div class="form-group ">
+                                <br />
+                                <button style="margin-top: 5px;" type="button" id="btnSearchList" class="btn btn-primary">Search <i class="fa fa-search"></i> </button>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="x_content">
+
+                        <div class="row mt-3">
+                            <div class="col-sm-12">
+                                <div class="card-box table-responsive">
+
+                                    <table id="tblpendingordersdetails" class="table table-striped table-bordered dt-responsive " cellspacing="0" width="100%">
+                                        <thead>
+                                            <tr>
+                                                <th style="color: black;">Order No</th>
+                                                <th style="color: black;">Product Name</th>
+                                                <th style="color: black;">Product price</th>
+                                                <th style="color: black;">Ent Date</th>
+                                                <th style="color: black;">User Name</th>
+                                                <th style="color: black;">User Address</th>
+                                                <th style="color: black;">Status</th>
+                                                <th style="color: black;">Product Image</th>
+                                                <th style="color: black;">Action</th>
+
+                                            </tr>
+                                        </thead>
+                                    </table>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="x_content">
+
+                    <div class="col-sm-2 col-lg-2 col-md-2">
+                        <div class="form-group ">
+                            <br />
+                            <button style="margin-top: 5px; width: 100%" type="button" id="assignButton" class="btn btn-primary">Approve Orders</button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="x_panel">
+
+                    <div class="x_content">
+                        <div class="row mt-3">
+                            <div class="col-sm-12">
+                                <div class="card-box table-responsive">
+
+                                    <table id="tbldeleiverdordersdetails" class="table table-striped table-bordered dt-responsive " cellspacing="0" width="100%">
+                                        <thead>
+                                            <tr>
+                                                <th style="color: black;">Order No</th>
+                                                <th style="color: black;">Product Name</th>
+                                                <th style="color: black;">Product price</th>
+                                                <th style="color: black;">Ent Date</th>
+                                                <th style="color: black;">User Name</th>
+                                                <th style="color: black;">User Address</th>
+                                                <th style="color: black;">Status</th>
+                                                <th style="color: black;">Product Image</th>
+                                                @*    <th style="color: black;">Action</th>*@
+
+                                            </tr>
+                                        </thead>
+                                    </table>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/Scripts/jquery-3.4.1.js"></script>
+<script src="~/build/js/Orders.js"></script>
+<script type="text/javascript">
+
+    $(document).ready(function () {
+        $('#txtFromDate').datetimepicker({
+            format: "dd-M-yyyy",
+            todayHighlight: true,
+            autoclose: true,
+            startView: 2,
+            minView: 2,
+            forceParse: 0,
+            pickerPosition: 'bottom-left'
+        }).attr('readonly', true).val(moment('01-May-2025').format('DD-MMM-YYYY'));
+        $('#txtToDate').datetimepicker({
+            format: "dd-M-yyyy",
+            todayHighlight: true,
+            autoclose: true,
+            startView: 2,
+            minView: 2,
+            forceParse: 0,
+            pickerPosition: 'bottom-left'
+        }).attr('readonly', true).val(moment('31-May-2025').format('DD-MMM-YYYY'));
+
+        GetOrdersDetails();
+        GetDeleiveredOrdersDetails();
+    });</script>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32413.511
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alfatah Mart Portal", "Alfatah Mart Portal\Alfatah Mart Portal.csproj", "{461C2A16-C428-4616-9F89-59E9500B0638}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{461C2A16-C428-4616-9F89-59E9500B0638}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{461C2A16-C428-4616-9F89-59E9500B0638}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{461C2A16-C428-4616-9F89-59E9500B0638}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{461C2A16-C428-4616-9F89-59E9500B0638}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F87B6E42-9036-47CB-8E85-9C4860BE3F9E}
+	EndGlobalSection
+EndGlobal
